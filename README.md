@@ -106,24 +106,8 @@ firebase login
 firebase deploy --only hosting
 ```
 
-### Alternative Deployment Options
 
-#### Netlify
-1. Sign up/login to [Netlify](https://www.netlify.com/)
-2. Drag and drop your project folder
-3. Your site will be live instantly!
 
-#### Vercel
-1. Sign up/login to [Vercel](https://vercel.com/)
-2. Import your repository
-3. Deploy with one click
-
-#### GitHub Pages
-1. Create a repository on GitHub
-2. Push your code
-3. Go to Settings > Pages
-4. Select your branch and folder
-5. Your site will be available at `https://yourusername.github.io/Portfolio`
 
 ## 🛠️ Technologies Used
 
@@ -234,7 +218,6 @@ This project is open source and available for personal use.
 
 ## 🙏 Acknowledgments
 
-- Design inspiration from [Bundlwise](http://bundlwise.com/) and [alsoarpit.com](https://alsoarpit.com/)
 - Fonts from [Google Fonts](https://fonts.google.com/)
 - Icons and SVG graphics
 - Firebase for hosting infrastructure
